@@ -1,36 +1,34 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saishekar555/saishekar555/74d0803832647823653cd3d189f5e10369918b5a/assets/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saishekar555/saishekar555/74d0803832643...">
-  <img src="https://raw.githubusercontent.com/saishekar555/saishekar555/74d0803832647823653cd3d189f5e10369918b5a/assets/dark.svg" width="100%" alt="Dammoju Sai Shekar Chary — Azure and AWS DevOps[...]
-</picture>
+<img src="assets/dark.svg" width="100%" alt="Dammoju Sai Shekar Chary — Azure & AWS DevOps Engineer">
 
-<a href="https://github.com/saishekar555"><img src="https://img.shields.io/badge/GitHub-saishekar555-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<br>
+
+<a href="https://github.com/saishekar555"><img src="https://img.shields.io/badge/GitHub-saishekar555-111827?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://linkedin.com/in/saishekar555"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+
+<br><br>
+
+**AZURE & AWS DEVOPS ENGINEER**  
+*Cloud Infrastructure • Kubernetes • Terraform • CI/CD • GitOps*
+
+📍 Hyderabad, India
 
 </div>
 
 ---
 
-# 👋 About Me
+## 👋 About Me
 
-**Azure & AWS DevOps Engineer** focused on cloud infrastructure, automation, CI/CD, containers, Kubernetes, Infrastructure as Code, and GitOps.
+I'm **Dammoju Sai Shekar Chary (Sai Shekar)** — an **Azure & AWS DevOps Engineer** with **5+ years of IT infrastructure and enterprise operations experience**, focused on cloud infrastructure, automation, CI/CD, containers, Kubernetes, Infrastructure as Code and GitOps.
 
-I have **5+ years of enterprise infrastructure and operations experience** and am building a cloud-native DevOps portfolio across **Microsoft Azure and AWS**.
+My hands-on portfolio covers **Azure, AWS, Terraform, Docker, Kubernetes, Amazon EKS, Azure AKS, Jenkins, Azure DevOps, Argo CD and Helm**, with DevSecOps and observability tooling across relevant projects.
 
-- ☁️ **Cloud:** Azure, AWS
-- 🏗️ **IaC:** Terraform
-- 🚀 **CI/CD:** Azure DevOps, Jenkins, GitHub
-- 🐳 **Containers:** Docker
-- ☸️ **Kubernetes:** AKS, EKS
-- 🔄 **GitOps:** Argo CD
-- 🔐 **DevSecOps:** SonarQube, Trivy, Gitleaks
-- 📊 **Observability:** Prometheus, Grafana
-- 🐧 **Systems:** Linux, Windows
+**Cloud → IaC → Containers → Kubernetes → CI/CD → GitOps → Security → Observability**
 
-📍 Hyderabad, India  
-🎯 Open to **Azure DevOps Engineer, AWS DevOps Engineer, Cloud Engineer, Kubernetes / Platform Engineer** opportunities.
+### 🎯 Target Roles
+
+`Azure DevOps Engineer` · `AWS DevOps Engineer` · `Cloud Engineer` · `Platform Engineer` · `Kubernetes Engineer` · `Cloud / DevOps Support Engineer`
 
 ---
 
@@ -38,42 +36,38 @@ I have **5+ years of enterprise infrastructure and operations experience** and a
 
 | Certification | Status |
 |---|---|
-| **AZ-104** — Microsoft Certified: Azure Administrator Associate | ✅ Certified |
-| **AZ-400** — Microsoft Certified: Azure DevOps Engineer Expert | ✅ Certified |
+| **AZ-104 — Microsoft Certified: Azure Administrator Associate** | ✅ Certified |
+| **AZ-400 — Microsoft Certified: Azure DevOps Engineer Expert** | ✅ Certified |
 
 ---
 
-## 🧰 Cloud & DevOps Stack
+# ☁️ Cloud & DevOps Stack
 
 <div align="center">
 
-**Cloud**
+**Cloud**  
+`AWS` `Azure`
 
-`AWS` `Azure` `EKS` `AKS`
-
-**Containers & Orchestration**
-
-`Docker` `Kubernetes` `Helm`
-
-**Infrastructure as Code**
-
+**Infrastructure as Code**  
 `Terraform`
 
-**CI/CD**
+**Containers & Kubernetes**  
+`Docker` `Kubernetes` `Amazon EKS` `Azure AKS` `Helm`
 
-`Jenkins` `Azure DevOps` `GitHub`
+**CI/CD & Automation**  
+`Jenkins` `Azure DevOps` `Azure Pipelines` `GitHub`
 
-**GitOps**
+**GitOps**  
+`Argo CD`
 
-`Argo CD` `GitOps`
+**DevSecOps**  
+`SonarCloud / SonarQube` `Trivy` `Gitleaks`
 
-**DevSecOps**
-
-`SonarQube` `Trivy` `Gitleaks`
-
-**Monitoring**
-
+**Observability**  
 `Prometheus` `Grafana`
+
+**Systems**  
+`Linux` `Windows`
 
 </div>
 
@@ -81,139 +75,256 @@ I have **5+ years of enterprise infrastructure and operations experience** and a
 
 # 🚀 Featured Projects
 
-## ☁️ Cloud & Infrastructure
+## 01 · AWS EKS + Argo CD GitOps
 
-### 🧭 Career Compass AI
-AI-powered career guidance application with a cloud-focused DevOps delivery workflow.
+### `aws-eks-argocd-gitops`
 
-**Focus:** Application deployment · Docker · CI/CD · Azure · Kubernetes
+**Flagship Kubernetes + GitOps project**
 
-🔗 [View Repository](https://github.com/saishekar555/career-compass-ai)
+A hands-on AWS project demonstrating Git-driven Kubernetes application delivery using **Amazon EKS, Amazon ECR, Docker, Kubernetes and Argo CD**.
 
-### 🏗️ Terraform Azure Infrastructure
-Reusable Infrastructure as Code for provisioning Azure resources with Terraform.
+```text
+Developer
+    │
+    ▼
+ GitHub
+    │
+    ▼
+ Docker Image
+    │
+    ▼
+ Amazon ECR
+    │
+    ▼
+ Amazon EKS
+    │
+    ▼
+  Argo CD
+    │
+    ▼
+Kubernetes Application
+```
 
-**Focus:** Terraform · Azure · Networking · Infrastructure as Code
+**Demonstrates**
 
-🔗 [View Repository](https://github.com/saishekar555/terraform-azure-infrastructure)
+- Git-stored Kubernetes manifests
+- Argo CD Application reconciliation
+- Docker image publishing to Amazon ECR
+- EKS Kubernetes deployment
+- Kubernetes health and rollout verification
+- Git-driven application version updates
+- Hands-on Kubernetes troubleshooting
+- Internal ClusterIP application exposure
 
----
+**Tech:** `AWS` `EKS` `ECR` `Docker` `Kubernetes` `Argo CD` `GitOps`
 
-## 🚀 CI/CD & Automation
-
-### ⚙️ AWS Jenkins CI/CD
-Hands-on AWS CI/CD project demonstrating automated application delivery with Jenkins and Docker.
-
-**Focus:** AWS · Jenkins · Docker · CI/CD · Application Deployment
-
-🔗 [View Repository](https://github.com/saishekar555/aws-jenkins-cicd-project)
-
----
-
-## ☸️ Kubernetes & GitOps
-
-### 🔄 AWS EKS + Argo CD GitOps
-End-to-end GitOps deployment on Amazon EKS using Docker, Amazon ECR, Kubernetes and Argo CD.
-
-The project demonstrates Git-driven Kubernetes delivery with Argo CD reconciliation, versioned container images, health checks and Kubernetes deployment management.
-
-**Focus:** AWS EKS · ECR · Kubernetes · Docker · GitHub · Argo CD · GitOps
-
-🔗 [View Repository](https://github.com/saishekar555/aws-eks-argocd-gitops)
-
-### 🔐 GitOps & DevSecOps on AKS
-Cloud-native GitOps and DevSecOps workflow on Azure Kubernetes Service.
-
-**Focus:** AKS · Argo CD · Helm · Docker · SonarQube · Trivy · Gitleaks
-
-🔗 [View Repository](https://github.com/saishekar555/gitops-devsecops-aks)
-
-### ⚡ Zenflow Dashboard
-Containerized application project demonstrating Docker and Kubernetes deployment workflows.
-
-🔗 [View Repository](https://github.com/saishekar555/zenflow-dashboard)
+🔗 **[View Repository →](https://github.com/saishekar555/aws-eks-argocd-gitops)**
 
 ---
 
-# 🔄 DevOps Workflow
+## 02 · AWS Jenkins CI/CD
+
+### `aws-jenkins-cicd-project`
+
+Hands-on Jenkins pipeline demonstrating automated containerized application delivery.
 
 ```text
 GitHub
    │
    ▼
-CI/CD ─────── Jenkins / Azure DevOps
+Jenkins
    │
-   ▼
-Docker
-   │
-   ├──────────────► ECR / ACR
-   │
-   ▼
-Kubernetes ──────► EKS / AKS
-   │
-   ▼
-Argo CD
-   │
-   ▼
-GitOps Application
-   │
-   ▼
-Observe ─────────► Prometheus / Grafana
+   ├── Checkout
+   ├── Build Docker Image
+   ├── Test
+   └── Deploy
+          │
+          ▼
+     Containerized App
 ```
 
-> This represents my overall Cloud/DevOps ecosystem. Individual projects use different subsets of these technologies.
+The verified Jenkinsfile stages are:
+
+**Checkout → Build Docker Image → Test → Deploy**
+
+**Tech:** `Jenkins` `Docker` `CI/CD`
+
+🔗 **[View Repository →](https://github.com/saishekar555/aws-jenkins-cicd-project)**
 
 ---
 
-# 🧠 Core Engineering Areas
+## 03 · Terraform Azure Infrastructure
 
-- Cloud infrastructure and administration across **Azure and AWS**
-- Infrastructure provisioning with **Terraform**
-- Docker image creation and containerized application delivery
-- Kubernetes deployments on **AKS and EKS**
-- CI/CD automation with **Azure DevOps and Jenkins**
-- GitOps workflows with **Argo CD**
-- Container image management with **ACR / ECR**
-- Kubernetes troubleshooting and rollout management
-- DevSecOps scanning with **SonarQube, Trivy and Gitleaks**
-- Monitoring and observability with **Prometheus and Grafana**
-- Linux and Windows infrastructure support
+### `terraform-azure-infrastructure`
+
+Infrastructure as Code project focused on defining and provisioning Azure infrastructure with **Terraform**.
+
+**Tech:** `Terraform` `Azure` `Infrastructure as Code`
+
+🔗 **[View Repository →](https://github.com/saishekar555/terraform-azure-infrastructure)**
 
 ---
 
-# 📊 GitHub Activity
+## 04 · GitOps + DevSecOps on AKS
+
+### `gitops-devsecops-aks`
+
+Cloud-native GitOps project focused on **Azure Kubernetes Service**, Argo CD, Helm and DevSecOps practices.
+
+Security tooling such as **Trivy, Sonar and Gitleaks** is represented according to the implementation/documentation evidence available in the repository.
+
+**Tech:** `Azure` `AKS` `Kubernetes` `Argo CD` `Helm` `DevSecOps`
+
+🔗 **[View Repository →](https://github.com/saishekar555/gitops-devsecops-aks)**
+
+---
+
+## 05 · Career Compass AI
+
+### `career-compass-ai`
+
+Cloud-native application demonstrating an **Azure DevOps → Docker → ACR → AKS** delivery workflow with code-quality integration.
+
+```text
+GitHub
+   │
+   ▼
+Azure Pipelines
+   │
+   ▼
+Docker Build
+   │
+   ▼
+Azure Container Registry
+   │
+   ▼
+Azure Kubernetes Service
+```
+
+Repository evidence includes `azure-pipelines.yml`, `Dockerfile`, Kubernetes deployment configuration and SonarCloud integration references.
+
+**Tech:** `Azure DevOps` `Azure Pipelines` `Docker` `ACR` `AKS` `SonarCloud`
+
+🔗 **[View Repository →](https://github.com/saishekar555/career-compass-ai)**
+
+---
+
+## 06 · Zenflow Dashboard
+
+### `zenflow-dashboard`
+
+Containerized dashboard project demonstrating application packaging and Kubernetes delivery using Azure Pipelines and Helm.
+
+Repository evidence includes Kubernetes deployment configuration, `azure-pipelines.yml` and the `zenflow-chart` Helm chart.
+
+**Tech:** `Docker` `Kubernetes` `Helm` `Azure Pipelines`
+
+🔗 **[View Repository →](https://github.com/saishekar555/zenflow-dashboard)**
+
+---
+
+# 🔄 Cloud DevOps Engineering Flow
+
+```text
+                    ┌──────────────────┐
+                    │      GitHub      │
+                    └────────┬─────────┘
+                             │
+                             ▼
+                  ┌────────────────────┐
+                  │       CI / CD      │
+                  │ Jenkins / Azure    │
+                  │     Pipelines      │
+                  └─────────┬──────────┘
+                            │
+                            ▼
+                    ┌──────────────┐
+                    │    Docker    │
+                    └──────┬───────┘
+                           │
+                 ┌─────────┴─────────┐
+                 ▼                   ▼
+          ┌─────────────┐     ┌─────────────┐
+          │    AWS      │     │    Azure    │
+          │   ECR/EKS   │     │   ACR/AKS   │
+          └──────┬──────┘     └──────┬──────┘
+                 │                   │
+                 └─────────┬─────────┘
+                           ▼
+                     ┌───────────┐
+                     │  Argo CD  │
+                     │  GitOps   │
+                     └─────┬─────┘
+                           │
+                           ▼
+                    ┌──────────────┐
+                    │ Kubernetes   │
+                    │ Application  │
+                    └──────────────┘
+```
+
+> This represents my overall Cloud/DevOps ecosystem. Individual repositories use different subsets of these technologies.
+
+---
+
+# 🧠 Engineering Focus
+
+| Area | Hands-on Focus |
+|---|---|
+| ☁️ Cloud | AWS · Azure |
+| 🏗️ IaC | Terraform |
+| 🐳 Containers | Docker |
+| ☸️ Kubernetes | EKS · AKS · Kubernetes · Helm |
+| 🚀 CI/CD | Jenkins · Azure Pipelines |
+| 🔄 GitOps | Argo CD |
+| 🔐 DevSecOps | SonarCloud/SonarQube · Trivy · Gitleaks |
+| 📊 Observability | Prometheus · Grafana |
+| 🖥️ Systems | Linux · Windows |
+
+---
+
+# 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=saishekar555&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=saishekar555&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak">
+<img src="https://github-readme-stats.vercel.app/api?username=saishekar555&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub statistics">
 
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saishekar555&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=saishekar555&theme=tokyonight&hide_border=true" width="48%" alt="GitHub contribution streak">
 
 </div>
 
 ---
 
-# 🎯 Career Focus
+# 🎯 Career Direction
 
-**Azure DevOps · AWS DevOps · Cloud Engineering · Kubernetes · Terraform · CI/CD · GitOps · Automation**
+I'm focused on opportunities involving:
 
-### Target Roles
+**Cloud Infrastructure · DevOps Automation · CI/CD · Kubernetes · Terraform · GitOps · Cloud Operations**
 
-`Azure DevOps Engineer` · `AWS DevOps Engineer` · `Cloud Engineer` · `Kubernetes Engineer` · `Platform Engineer` · `Cloud Infrastructure Engineer`
+### Currently targeting
+
+`Azure DevOps Engineer`
+
+`AWS DevOps Engineer`
+
+`Cloud Engineer`
+
+`Platform Engineer`
+
+`Kubernetes Engineer`
+
+`Cloud / DevOps Support Engineer`
 
 📍 **Hyderabad, India**
 
 ---
 
-# 🤝 Connect
+# 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://linkedin.com/in/saishekar555"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/saishekar555"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/saishekar555"><img src="https://img.shields.io/badge/GitHub-saishekar555-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://linkedin.com/in/saishekar555"><img src="https://img.shields.io/badge/LinkedIn-saishekar555-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
 <br><br>
 
@@ -221,6 +332,6 @@ Observe ─────────► Prometheus / Grafana
 
 <br><br>
 
-`Build → Automate → Secure → Deploy → Observe → Improve`
+`BUILD → AUTOMATE → SECURE → DEPLOY → OBSERVE → IMPROVE`
 
 </div>
