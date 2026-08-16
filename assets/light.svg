@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 500">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop stop-color="#0078D4"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+</defs>
+<rect width="1400" height="500" rx="28" fill="#0F172A"/>
+<rect x="2" y="2" width="1396" height="496" rx="27" fill="none" stroke="url(#g)" stroke-opacity=".7"/>
+<circle cx="1180" cy="120" r="190" fill="#0078D4" opacity=".08"><animate attributeName="r" values="175;205;175" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1260" cy="390" r="150" fill="#7C3AED" opacity=".07"><animate attributeName="r" values="135;165;135" dur="8s" repeatCount="indefinite"/></circle>
+<text x="60" y="70" fill="#64748B" font-family="monospace" font-size="16">$ whoami</text>
+<text x="60" y="108" fill="#0F172A" font-family="monospace" font-size="29">sai-shekar</text>
+<text x="60" y="158" fill="#64748B" font-family="monospace" font-size="16">$ cloud</text>
+<text x="60" y="195" fill="#22D3EE" font-family="monospace" font-size="23">aws + azure</text>
+<text x="60" y="245" fill="#64748B" font-family="monospace" font-size="16">$ platform</text>
+<text x="60" y="282" fill="#60A5FA" font-family="monospace" font-size="23">kubernetes + terraform</text>
+<text x="60" y="332" fill="#64748B" font-family="monospace" font-size="16">$ delivery</text>
+<text x="60" y="369" fill="#A78BFA" font-family="monospace" font-size="23">ci/cd + gitops</text>
+<text x="60" y="419" fill="#64748B" font-family="monospace" font-size="16">$ security</text>
+<text x="60" y="456" fill="#10B981" font-family="monospace" font-size="23">devsecops</text>
+<line x1="430" y1="48" x2="430" y2="452" stroke="#CBD5E1"/>
+<rect x="475" y="48" width="865" height="404" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="590" y="84" fill="#64748B" font-family="monospace" font-size="13">cloud-devops@portfolio:~</text>
+<text x="520" y="150" fill="#0F172A" font-family="Arial,sans-serif" font-size="38" font-weight="700">Dammoju Sai Shekar Chary</text>
+<text x="520" y="194" fill="#22D3EE" font-family="monospace" font-size="24">Azure &amp; AWS DevOps Engineer</text>
+<text x="520" y="230" fill="#64748B" font-family="monospace" font-size="15">Cloud Infrastructure • Kubernetes • Terraform • CI/CD • GitOps</text>
+<rect x="520" y="260" width="760" height="76" rx="14" fill="#F1F5F9" stroke="#CBD5E1"/>
+<text x="545" y="292" fill="#10B981" font-family="monospace" font-size="14">$ pipeline</text>
+<text x="545" y="318" fill="#CBD5E1" font-family="monospace" font-size="15">GitHub → CI/CD → Docker → ECR/ACR → EKS/AKS → Argo CD</text>
+<text x="520" y="370" fill="#64748B" font-family="monospace" font-size="14">certifications</text>
+<text x="520" y="398" fill="#0F172A" font-family="monospace" font-size="15">AZ-104  •  AZ-400</text>
+<text x="520" y="430" fill="#64748B" font-family="monospace" font-size="13">Hyderabad, India • Cloud / DevOps opportunities</text>
+<rect x="1235" y="288" width="8" height="21" fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
